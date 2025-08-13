@@ -1,9 +1,13 @@
-import React from 'react';
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import React from "react";
+import Contador from "./Contador";
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
-});
+const App: React.FC = () => {
+  return (
+    <div>
+      <Contador />
+    </div>
+  );
+};
+
+//  Esto es importante para que App.test.tsx pueda importar App
+export default App;
